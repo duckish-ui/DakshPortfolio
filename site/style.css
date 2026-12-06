@@ -188,3 +188,12 @@ h2 {
 .chess td.peak { font-weight: 700; }
 .chess-note { color: var(--muted); font-size: 13px; margin: 10px 0 0; }
 @media (max-width: 480px) { .chess .rec { display: none; } }
+.chess td.peak a { border-bottom: 1px dashed var(--faint); }
+.chess td.peak a:hover { border-bottom-color: var(--accent); }
+.chess-page h2 a { color: var(--fg); border-bottom: 1px dashed var(--faint); }
+.chess-page h2 a:hover { color: var(--accent); }
+.chess-foot { margin-top: 8px; }
+.plain { margin: 0; padding-left: 18px; }
+.plain li { padding: 3px 0; }
+.plain li::marker { color: var(--gold); }
+@media (max-width: 480px) { .chess .games { display: none; } }

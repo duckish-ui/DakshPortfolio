@@ -9,17 +9,29 @@
       table.querySelectorAll("tr[data-mode]").forEach(row => {
         const s = stats[row.dataset.mode];
         if (!s) return;
-        const set = (cls, v) => { if (v != null) row.querySelector(cls).textContent = v; };
+        const cell = cls => row.querySelector(cls);
+        const set = (cls, v) => { if (v != null && cell(cls)) cell(cls).textContent = v; };
         if (row.dataset.mode === "tactics") {
           set(".now", s.highest && s.highest.rating);
           set(".peak", s.highest && s.highest.rating);
           const rush = stats.puzzle_rush && stats.puzzle_rush.best;
-          if (rush) set(".rec", `rush best ${rush.score}`);
+          if (rush) set(".rec", `puzzle rush best ${rush.score}`);
           return;
         }
         set(".now", s.last && s.last.rating);
-        set(".peak", s.best && s.best.rating);
-        if (s.record) set(".rec", `${s.record.win} / ${s.record.loss} / ${s.record.draw}`);
+        if (s.best) {
+          const peak = cell(".peak");
+          peak.textContent = "";
+          const a = document.createElement("a");
+          a.href = s.best.game; a.target = "_blank"; a.rel = "noopener";
+          a.textContent = s.best.rating;
+          peak.append(a);
+        }
+        if (s.record) {
+          const { win, loss, draw } = s.record;
+          set(".rec", `${win} / ${loss} / ${draw}`);
+          set(".games", (win + loss + draw).toLocaleString());
+        }
       });
     })
     .catch(() => {});
