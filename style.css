@@ -175,3 +175,16 @@ h2 {
 .resume-dl:hover { border-bottom-color: var(--accent); }
 .resume-frame { flex: 1; width: 100%; border: 0; }
 .resume-page .theme { top: 8px; }
+
+/* ---------- chess ---------- */
+.chess { border-collapse: collapse; margin-top: 10px; font-size: 13px; width: 100%; }
+.chess th, .chess td { text-align: right; padding: 3px 0 3px 14px; white-space: nowrap; }
+.chess th:first-child, .chess td:first-child { text-align: left; padding-left: 0; }
+.chess th { font-weight: 400; color: var(--muted); border-bottom: 1px dashed var(--faint); }
+.chess th a { color: var(--fg); font-weight: 700; }
+.chess th a:hover { color: var(--accent); }
+.chess td { color: var(--muted); }
+.chess td.now, .chess td.peak { color: var(--fg); }
+.chess td.peak { font-weight: 700; }
+.chess-note { color: var(--muted); font-size: 13px; margin: 10px 0 0; }
+@media (max-width: 480px) { .chess .rec { display: none; } }
