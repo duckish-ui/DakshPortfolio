@@ -1,0 +1,7 @@
+{
+  "name": "architecture-diagrams",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "elkjs": "^0.11.0" }
+}

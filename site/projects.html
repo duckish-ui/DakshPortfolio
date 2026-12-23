@@ -17,11 +17,12 @@
 <main class="page">
   <a class="back" href="index.html">home</a>
   <h1>projects</h1>
+  <nav class="tabs" aria-label="Project views"><a href="projects.html" aria-current="page">overview</a><a href="architecture.html">architecture</a></nav>
 
   <article class="project">
     <div class="p-head">
       <span class="p-title">argus</span>
-      <span class="p-links"><a href="https://devpost.com/software/tes-98gkqx" target="_blank" rel="noopener">devpost</a><a href="https://github.com/RajH995/valid-but-wrong" target="_blank" rel="noopener">code</a></span>
+      <span class="p-links"><a href="https://devpost.com/software/tes-98gkqx" target="_blank" rel="noopener">devpost</a><a href="https://github.com/RajH995/valid-but-wrong" target="_blank" rel="noopener">code</a><a href="architecture.html#argus">architecture</a></span>
       <span class="p-when">oct – nov 2026</span>
     </div>
     <p class="p-desc">real-time detector for spoofed rocket telemetry that passes every crc check: 11 physics rules plus gru and 1d-cnn models, hardened against a ppo attacker. 0 false alarms on 18 held-out falcon 9 flights, 16,384 streams scored in ~16 ms with tensorrt, and 12,000 frames/s across 1,200 vehicles on kubernetes.</p>
@@ -32,7 +33,7 @@
   <article class="project">
     <div class="p-head">
       <span class="p-title">guthealth</span>
-      <span class="p-links"><a href="https://guthealth-3sxx.onrender.com/" target="_blank" rel="noopener">live</a><a href="https://github.com/duckish-ui/GutHealth" target="_blank" rel="noopener">code</a></span>
+      <span class="p-links"><a href="https://guthealth-3sxx.onrender.com/" target="_blank" rel="noopener">live</a><a href="https://github.com/duckish-ui/GutHealth" target="_blank" rel="noopener">code</a><a href="architecture.html#guthealth">architecture</a></span>
       <span class="p-when">apr – jul 2026</span>
     </div>
     <p class="p-desc">full-stack health tracker that flags foods linked to delayed symptoms with 500-iteration permutation tests and fdr correction, plus an llm insight workflow with a statistical fallback.</p>
@@ -42,7 +43,7 @@
   <article class="project">
     <div class="p-head">
       <span class="p-title">drift-st · nasa</span>
-      <span class="p-links"><a href="https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1884625" target="_blank" rel="noopener">agu abstract</a><a href="https://github.com/duckish-ui/SEES-Dimensionality-Reduction-for-GLOBE-Dataset" target="_blank" rel="noopener">code</a></span>
+      <span class="p-links"><a href="https://agu.confex.com/agu/agu25/meetingapp.cgi/Paper/1884625" target="_blank" rel="noopener">agu abstract</a><a href="https://github.com/duckish-ui/SEES-Dimensionality-Reduction-for-GLOBE-Dataset" target="_blank" rel="noopener">code</a><a href="architecture.html#drift-st">architecture</a></span>
       <span class="p-when">may – dec 2025</span>
     </div>
     <p class="p-desc">compared pca, umap and t-sne on 716k nasa globe surface-temperature readings; pca won on every clustering metric (silhouette 0.45, davies-bouldin 0.83) and an isolation forest/dbscan/gmm ensemble flagged 93 anomalies.</p>
@@ -53,7 +54,7 @@
   <article class="project">
     <div class="p-head">
       <span class="p-title">rainfall forecasting · gmu assip</span>
-      <span class="p-links"><a href="https://journals.gmu.edu/jssr/article/view/5168" target="_blank" rel="noopener">paper</a><a href="https://github.com/duckish-ui/Machine-Learning-ASSIP" target="_blank" rel="noopener">code</a></span>
+      <span class="p-links"><a href="https://journals.gmu.edu/jssr/article/view/5168" target="_blank" rel="noopener">paper</a><a href="https://github.com/duckish-ui/Machine-Learning-ASSIP" target="_blank" rel="noopener">code</a><a href="architecture.html#rainfall">architecture</a></span>
       <span class="p-when">summer 2025</span>
     </div>
     <p class="p-desc">lstm vs xgboost on 133k hourly rainfall observations (2012–2024); a stacked ensemble beat both on unseen 2023–2024 data (rmse 1.38 mm, r² 0.52).</p>
@@ -64,7 +65,7 @@
   <article class="project">
     <div class="p-head">
       <span class="p-title">pillpoint</span>
-      <span class="p-links"><a href="https://www.youtube.com/watch?v=Mfo9XYn5cXk" target="_blank" rel="noopener">video</a><a href="https://github.com/duckish-ui/IEEE-SSCS-Contest" target="_blank" rel="noopener">code</a></span>
+      <span class="p-links"><a href="https://www.youtube.com/watch?v=Mfo9XYn5cXk" target="_blank" rel="noopener">video</a><a href="https://github.com/duckish-ui/IEEE-SSCS-Contest" target="_blank" rel="noopener">code</a><a href="architecture.html#pillpoint">architecture</a></span>
       <span class="p-when">2025 · backend dec 2026</span>
     </div>
     <p class="p-desc">smart pill dispenser for dementia care, with ~99% dispensing accuracy over 500 test runs of the contest build. the dec 2026 backend adds offline-first sync and alerts for missed or jammed doses. it prevents double doses during power cuts and wi-fi outages, with 0 repeats across 2,400 simulated doses.</p>
@@ -75,7 +76,7 @@
   <article class="project">
     <div class="p-head">
       <span class="p-title">quittogether</span>
-      <span class="p-links"><a href="https://www.youtube.com/watch?v=s28rSpq_aWw" target="_blank" rel="noopener">video</a><a href="https://github.com/duckish-ui/QuitTogether" target="_blank" rel="noopener">code</a></span>
+      <span class="p-links"><a href="https://www.youtube.com/watch?v=s28rSpq_aWw" target="_blank" rel="noopener">video</a><a href="https://github.com/duckish-ui/QuitTogether" target="_blank" rel="noopener">code</a><a href="architecture.html#quittogether">architecture</a></span>
       <span class="p-when">2024 · ml upgrade dec 2026</span>
     </div>
     <p class="p-desc">cross-platform quit-smoking app that grew to ~300 users. the dec 2026 ml upgrade added an on-device relapse-risk pipeline (scikit-learn → tflite) that scores 14 check-in features to time craving nudges, and grounded quitbot in 33 nih/nci pages with rag and citations, lifting fact coverage from 87% to 98% on 46 eval questions. crisis messages go straight to 988 resources instead of the llm.</p>
@@ -86,7 +87,7 @@
   <article class="project">
     <div class="p-head">
       <span class="p-title">liftlog</span>
-      <span class="p-links"><a href="https://liftlog-mauve.vercel.app" target="_blank" rel="noopener">live</a><a href="https://github.com/duckish-ui/liftlog" target="_blank" rel="noopener">code</a></span>
+      <span class="p-links"><a href="https://liftlog-mauve.vercel.app" target="_blank" rel="noopener">live</a><a href="https://github.com/duckish-ui/liftlog" target="_blank" rel="noopener">code</a><a href="architecture.html#liftlog">architecture</a></span>
     </div>
     <p class="p-desc">gym tracker: log sets, then see streaks, weekly volume, personal records and progress charts.</p>
     <p class="p-stack">next.js · typescript · jwt auth · vercel</p>
@@ -95,7 +96,7 @@
   <article class="project">
     <div class="p-head">
       <span class="p-title">internship-radar</span>
-      <span class="p-links"><a href="https://github.com/duckish-ui/internship-radar" target="_blank" rel="noopener">code</a></span>
+      <span class="p-links"><a href="https://github.com/duckish-ui/internship-radar" target="_blank" rel="noopener">code</a><a href="architecture.html#internship-radar">architecture</a></span>
     </div>
     <p class="p-desc">live dashboard that pulls swe internship postings from several public lists and flags new ones the moment they appear.</p>
     <p class="p-stack">node.js · javascript · no dependencies</p>
